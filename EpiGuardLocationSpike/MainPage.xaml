@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="EpiGuardLocationSpike.MainPage"
+    Title="EpiGuard Location Test"
+    BackgroundColor="#F5F8F7">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="25"
+            Spacing="20">
+
+            <!-- Application Heading -->
+            <Label
+                Text="EpiGuard ZA"
+                FontSize="30"
+                FontAttributes="Bold"
+                TextColor="#145C55"
+                HorizontalOptions="Center" />
+
+            <Label
+                Text="Background Location Experiment"
+                FontSize="16"
+                TextColor="#555555"
+                HorizontalOptions="Center" />
+
+            <BoxView
+                HeightRequest="2"
+                Color="#145C55"
+                Margin="0,5" />
+
+            <!-- Location Status -->
+            <Frame
+                BackgroundColor="White"
+                CornerRadius="12"
+                Padding="20"
+                HasShadow="True">
+
+                <VerticalStackLayout Spacing="12">
+
+                    <Label
+                        Text="Location Status"
+                        FontSize="20"
+                        FontAttributes="Bold"
+                        TextColor="#145C55" />
+
+                    <Label
+                        x:Name="LocationStatusLabel"
+                        Text="Waiting to start location test..."
+                        FontSize="15"
+                        TextColor="#333333" />
+
+                    <Label
+                        x:Name="LatitudeLabel"
+                        Text="Latitude: Not available"
+                        FontSize="14"
+                        TextColor="#333333" />
+
+                    <Label
+                        x:Name="LongitudeLabel"
+                        Text="Longitude: Not available"
+                        FontSize="14"
+                        TextColor="#333333" />
+
+                    <Label
+                        x:Name="AccuracyLabel"
+                        Text="Accuracy: Not available"
+                        FontSize="14"
+                        TextColor="#333333" />
+
+                    <Label
+                        x:Name="UpdateTimeLabel"
+                        Text="Last update: Not available"
+                        FontSize="14"
+                        TextColor="#333333" />
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+            <!-- Location Button -->
+            <Button
+                x:Name="GetLocationButton"
+                Text="Get Current Location"
+                BackgroundColor="#145C55"
+                TextColor="White"
+                CornerRadius="12"
+                HeightRequest="55"
+                FontAttributes="Bold"
+                Clicked="GetLocationButton_Clicked" />
+
+            <!-- Information -->
+            <Label
+                Text="This application is being used to investigate the reliability of location services on different Android devices."
+                FontSize="13"
+                TextColor="#666666"
+                HorizontalTextAlignment="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

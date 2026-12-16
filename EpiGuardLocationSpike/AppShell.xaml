@@ -1,0 +1,11 @@
+<Shell
+    x:Class="EpiGuardLocationSpike.AppShell"
+    xmlns:local="clr-namespace:EpiGuardLocationSpike"
+    Title="EpiGuardLocationSpike">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>
